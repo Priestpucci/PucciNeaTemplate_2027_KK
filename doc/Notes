@@ -1,0 +1,5 @@
+--- SAVE & PUSH NOTE ---
+
+#git add .
+#git commit -m "Added learning notes"
+#git push
