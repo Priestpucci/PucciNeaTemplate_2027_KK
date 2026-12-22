@@ -3,3 +3,17 @@
 #git add .
 #git commit -m "Added learning notes"
 #git push
+
+--- DATABASE NOTE ---
+
+NOT NULL = field cannot be left empty
+NULL = field can be left empty
+UNIQUE = two users cannot hav same element e.g. username 
+AUTOINCREMENT = automatically increases ID for every new user 
+DEFAULT e.g. 'Viewer' = default assigned role
+COLLATE NOCASE = ignores capital and lowercase letters - extra protection 
+
+
+why cursors are important and why we use them and - connection.execute
+
+ initial_fail_at  - (OBJ 1.4)
