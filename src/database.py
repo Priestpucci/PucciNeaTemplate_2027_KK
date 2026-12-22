@@ -52,9 +52,5 @@ CREATE TABLE IF NOT EXISTS User  (
   
   
   
-  connection.commit()
-  connection.close()
-
-print("successfully creation")
 
 
